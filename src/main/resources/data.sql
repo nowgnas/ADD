@@ -1,0 +1,1 @@
+-- Example project keeps seed data empty. Product existence is handled by ProductClient.
